@@ -1,0 +1,5 @@
+bin/
+*.gcda
+*.gcno
+*.gcov
+*_cov
